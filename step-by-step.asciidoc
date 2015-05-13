@@ -1,0 +1,3 @@
+ try to study how to use the github;
+ study english every day by learning ted;
+ study selenium to automation testing with java.
